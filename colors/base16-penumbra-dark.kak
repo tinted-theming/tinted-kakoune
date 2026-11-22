@@ -4,27 +4,27 @@
 # Tinted Theming: (https://github.com/tinted-theming)
 #
 # Authors:
-# Scheme: Zachary Weiss (https://github.com/zacharyweiss)
+# Scheme: Neal McKee (https://github.com/nealmckee/penumbra)
 # Template: Jamy Golden (https://github.com/JamyGolden)
 
 # palette
 
-declare-option str base00 'rgb:24272b'
-declare-option str base01 'rgb:303338'
-declare-option str base02 'rgb:3e4044'
-declare-option str base03 'rgb:636363'
-declare-option str base04 'rgb:8f8f8f'
-declare-option str base05 'rgb:bebebe'
-declare-option str base06 'rgb:fff7ed'
-declare-option str base07 'rgb:fffdfb'
-declare-option str base08 'rgb:ca736c'
-declare-option str base09 'rgb:ba823a'
-declare-option str base0A 'rgb:8d9741'
-declare-option str base0B 'rgb:47a477'
-declare-option str base0C 'rgb:00a2af'
-declare-option str base0D 'rgb:5794d0'
-declare-option str base0E 'rgb:9481cc'
-declare-option str base0F 'rgb:bc73a4'
+declare-option str base00 'rgb:2c2e31'
+declare-option str base01 'rgb:383a3d'
+declare-option str base02 'rgb:484a4d'
+declare-option str base03 'rgb:5e6063'
+declare-option str base04 'rgb:777879'
+declare-option str base05 'rgb:8b8b8b'
+declare-option str base06 'rgb:b4b1ad'
+declare-option str base07 'rgb:efe8dd'
+declare-option str base08 'rgb:ba616a'
+declare-option str base09 'rgb:b3763e'
+declare-option str base0A 'rgb:948a1d'
+declare-option str base0B 'rgb:4f9158'
+declare-option str base0C 'rgb:008986'
+declare-option str base0D 'rgb:0081b4'
+declare-option str base0E 'rgb:7176ae'
+declare-option str base0F 'rgb:9c67a1'
 
 # code
 

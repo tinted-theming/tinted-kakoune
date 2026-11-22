@@ -22,8 +22,8 @@ declare-option str base09 'rgb:d08770'
 declare-option str base0A 'rgb:ebcb8b'
 declare-option str base0B 'rgb:a3be8c'
 declare-option str base0C 'rgb:88c0d0'
-declare-option str base0D 'rgb:b48ead'
-declare-option str base0E 'rgb:d4a574'
+declare-option str base0D 'rgb:81a1c1'
+declare-option str base0E 'rgb:b48ead'
 declare-option str base0F 'rgb:a85f48'
 
 # code
